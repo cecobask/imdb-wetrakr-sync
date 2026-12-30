@@ -15,7 +15,7 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.1.1 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/bogdanfinn/fhttp v0.5.36 // indirect
 	github.com/bogdanfinn/tls-client v1.9.1 // indirect
 	github.com/bogdanfinn/utls v1.6.5 // indirect
